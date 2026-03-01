@@ -98,15 +98,21 @@ void testWithdraw_InsufficientFunds_ThrowsException() {
 *Run `mvn clean test` mapped to output test case validations.* 
 
 ## 7. Visual Documentation
-*(Replace the placeholder codes below with screenshots of your actual terminal output executing `mvn exec:java -Dexec.mainClass="com.bank.Main"`)*
 
-> **Console Output: Booting System and Generating Data**
-> 
-> <img src="image-source-link-here.png" alt="Console Log Initialization Output Snippet" width="600"/>
+## System Overview
 
-> **Console Output: Final System Report & Performance Metrics Validation**
-> 
-> <img src="image-source-link-here.png" alt="Performance Metrics Overview Dashboard" width="600"/>
+<img width="440" height="295" alt="01" src="https://github.com/user-attachments/assets/ef34b2e8-d8ba-4bbf-ad0a-ae0f95661b58" />
 
----
-*Developed to meet standard specifications of the Java Banking System simulation.*
+## High-Value Accounts & Reports
+
+<img width="378" height="295" alt="02" src="https://github.com/user-attachments/assets/10bc0284-73bb-4f2f-b285-1d345d8acd4f" />
+
+## Interest & Performance Metrics
+
+<img width="411" height="277" alt="03" src="https://github.com/user-attachments/assets/2b2e8a3b-48f1-48a6-9aeb-19854278ca24" />
+
+
+
+
+
+
